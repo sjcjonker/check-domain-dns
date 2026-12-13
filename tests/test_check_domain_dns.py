@@ -24,7 +24,7 @@ class DomainDNS(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "example.org.json"
             records = {key: [] for key in plugin.make_plan("example.org", set())}
-            document = {"schema": 1, "domain": "example.org", "exclude": [], "records": records}
+            document = {"schema": 4, "mail": False, "selectors": [], "dnssec": False, "domain": "example.org", "exclude": [], "records": records}
             plugin.save_state(path, document, False)
             loaded, _ = plugin.load_state(path, "example.org")
             self.assertEqual(loaded["records"], records)
