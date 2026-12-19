@@ -136,3 +136,7 @@ python3 -B -m unittest discover -s tests -v
 ## License
 
 Licensed under the GNU General Public License v3.0 or later (`GPL-3.0-or-later`). See [LICENSE](LICENSE).
+
+## Upstream references
+
+- [dnspython documentation](https://dnspython.readthedocs.io/en/latest/)
